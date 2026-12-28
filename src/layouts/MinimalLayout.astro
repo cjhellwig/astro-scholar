@@ -5,7 +5,7 @@ import { SITE_DATA } from '../constants';
 
 import '../styles/global.css';
 
-const { pageTitle, description, headerTagLine = SITE_DATA.description } = Astro.props;
+const { pageTitle, description = SITE_DATA.description, headerTagLine } = Astro.props;
 const title = `${SITE_DATA.name}${pageTitle ? ` | ${pageTitle}` : ""}`;
 ---
 
