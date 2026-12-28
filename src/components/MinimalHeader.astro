@@ -2,12 +2,14 @@
 import Menu from '../components/Menu.astro';
 import Navigation from '../components/Navigation.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
+
+const { headerTagLine } = Astro.props
 ---
 
 <header>
   <nav>
     <div class="nav-left">
-       C.J. Hellwig | NYC Physics Tutor
+       C.J. Hellwig | {headerTagLine}
     </div>
     <div class="nav-right">
       <ThemeToggle />
