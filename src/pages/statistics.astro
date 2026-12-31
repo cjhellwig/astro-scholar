@@ -1,0 +1,87 @@
+---
+import Layout from '../layouts/MinimalLayout.astro';
+import Hero from '../components/Hero.astro';
+import { SITE_DATA } from '../constants';
+
+import ContactForm from '../components/ContactForm.astro';
+
+import '../styles/home.css';
+import '../styles/about.css';
+---
+
+<Layout pageTitle="NYC Physics Tutor" headerTagLine="NYC Statistics Tutor">
+	<Hero 
+		name={SITE_DATA.name} 
+		tagline="Statistics Tutoring with 20+ Years of Experience" 
+		twitter={SITE_DATA.twitter}
+		linkedin={SITE_DATA.linkedin}
+		scholar={SITE_DATA.scholar}
+		email={SITE_DATA.email}
+	/>
+
+    <div class="page-container">
+        <div class="about-content">
+            <div class="about-intro-wrapper centered-column">
+                <p class="intro-text" id="services">
+                    Since 2003, I've provided expert one-on-one instruction for high school and university students across New York City. You will benefit from my deep familiarity with local curricula, access to targeted problem sets, and a patient approach that is entirely tailored to the student's learning style. I also provide regular progress updates so parents always know how things are going.
+                <br><br>
+                    Call or text me at <a href="tel:+17187537060">718-753-7060</a>, email me at <a href={`mailto:${SITE_DATA.email}`}>cjhellwig@gmail.com</a>, or use the <a href="#contact">contact form</a> below. Let’s map out a plan for upcoming tests and coursework. Reach out today to discuss goals and schedule a session. 
+                </p>
+            </div>
+
+            <section>
+                <h2 id="teachingstyle">The Approach: Experience, Patience, and Vast Resources</h2>
+				<p class="intro-text">
+					I’ve explained statistical concepts hundreds of times to students across a wide spectrum of backgrounds and learning styles. However, tutoring isn't just about me simply lecturing or walking through formulas; most of our time is spent working through problems together. In statistics, knowing which test or distribution applies—and how to interpret the result—is often harder than the arithmetic itself. I give students enough hints and clues so they can work through problems with effort but without frustration or time-wasting detours, because that is where real learning happens.
+          <br><br>
+          Beyond a patient guide, students gain access to a massive archive of curated practice problems, past exams, and custom flashcard decks. The best way to do well on a statistics test is to master problem types and underlying concepts, and I have both the resources and the discernment to provide students with the exact practice they'll need to walk into test day fully prepared.
+				</p>
+			</section>
+
+			<section>
+                <h2 id="experience">Proven Experience with NYC’s Top Schools</h2>
+				<p class="intro-text">
+					I’ve been tutoring statistics and math in New York City for over two decades. Because I work extensively with students from top local independent and prep schools—including Trinity, Dalton, Chapin, and Horace Mann—as well as with undergraduates at NYU and Columbia, I know the exact pacing, rigor, and expectations of your statistics syllabus.
+					<br><br>
+					Whether we are dealing with high school AP Statistics, introductory college statistics, or calculus-based probability and statistics for economics and STEM majors, I already know the exact demands of these courses, having guided dozens of students through them successfully.
+				</p>
+			</section>
+
+            <section>
+                <h2>Subjects Covered</h2>
+                <ul class="education-list icon-list">
+                    <li id="highschool">
+                        <span class="list-item-title">High School</span>
+                        <span class="list-item-description">From basic intro classes to AP Statistics, I help students at elite NYC independent and prep schools like Trinity, Dalton, Horace Mann, and Chapin master exploratory data analysis, probability, sampling distributions, confidence intervals, and hypothesis testing. I have a strong, proven track record of helping them secure a 5 on the AP exam—and writing clear, accurate free-response explanations that earn full credit. I also make it a point to keep parents regularly updated on how their student is progressing.</span>
+                    </li>
+                    <li id="college">
+                        <span class="list-item-title">College & University</span>
+                        <span class="list-item-description">For undergraduates tackling introductory statistics, quantitative methods, or calculus-based probability and statistics (including the calculus-based sequences required for economics majors at Columbia and NYU), I help students master the mathematical foundations behind distributions, estimation, hypothesis testing, and regression—protecting their GPA and keeping them on track for economics, finance, pre-med, and social science prerequisites.</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+				<h2 id="testinomials">Testimonials</h2>
+				<p class="intro-text">"I was having a really rough time with calculus-based stats at Columbia—the class moves fast and the problem sets were taking me forever. C.J. is really good at explaining the concepts clearly, already knew the exact style of the course, and pulled practice problems that were way closer to our actual tests than the textbook. Ended up doing way better on the final than I expected."
+					<br>– Max Rosenberg
+				</p>
+				<p class="intro-text">"We hired C.J. in January when my daughter's AP Stats grade started slipping and she was dreading the AP exam. C.J. already knew the pace of her school's curriculum and gave her targeted practice sets for the exact areas where she was losing points. He pulled her grade up and she scored a 5 on the AP!"
+					<br>– Priya K.
+				</p>
+			</section>
+
+            <section id="contact">
+                <h2>Reach Out to Get Started With One-on-One Statistics Support</h2>
+				<p class="intro-text">
+                    Call or text me at <a href="tel:+17187537060">718-753-7060</a>, email me at <a href={`mailto:${SITE_DATA.email}`}>cjhellwig@gmail.com</a>, or use the contact form below. Let’s map out a plan for your upcoming tests and coursework. Reach out today to discuss your goals and schedule a session. 
+				</p>
+				<div class="contact-form-section">
+		            <ContactForm source="Statistics Landing Page"/>
+        		</div>
+			</section>
+
+
+        </div>
+	</div>
+</Layout>
